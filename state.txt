@@ -1,0 +1,7 @@
+3
+vihan
+veera
+vidhi
+2
+2 3.00 |chocolate| 0 1 2
+1 150.00 |icecream| 0 1 2
